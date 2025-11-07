@@ -23,6 +23,7 @@ pub fn main() void {
         0o131, // octal
         0b1101000, // binary
         0x66, // hex
+        0,
     };
 
     print("{s} is cool.\n", .{zig});

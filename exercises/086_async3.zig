@@ -13,7 +13,10 @@ pub fn main() void {
     const n = 5;
     var foo_frame = async foo(n);
 
-    ???
+    while (foo_frame) |frame| {
+        resume frame;
+        foo_frame = null; 
+    }
 
     print("\n", .{});
 }

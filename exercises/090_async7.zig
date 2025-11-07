@@ -29,7 +29,7 @@ pub fn main() void {
     // The main() function can not be async. But we know
     // getBeef() will not suspend with this particular
     // invocation. Please make this okay:
-    var my_beef = getBeef(0);
+    var my_beef = nosuspend getBeef(0); //// Use 'nosuspend' because we KNOW getBeef won't suspend here
 
     print("beef? {X}!\n", .{my_beef});
 }

@@ -16,7 +16,7 @@ pub fn main() void {
 
     while (global_counter <= 5) {
         print("{} ", .{global_counter});
-        ???
+        resume foo_frame;                     // resume the async function
     }
 
     print("\n", .{});
@@ -24,7 +24,7 @@ pub fn main() void {
 
 fn foo() void {
     while (true) {
-        ???
-        ???
+        global_counter += 1; // increment the global counter
+        suspend {};          // suspend after each increment
     }
 }

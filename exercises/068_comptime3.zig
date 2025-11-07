@@ -43,8 +43,8 @@ const Schooner = struct {
         //
         // Please change this so that it sets a 0 scale to 1
         // instead.
-        if (my_scale == 0) @compileError("Scale 1:0 is not valid!");
-
+        //if (my_scale == 0) @compileError("Scale 1:0 is not valid!");
+        if (my_scale == 0) my_scale = 1;
         self.scale = my_scale;
         self.hull_length /= my_scale;
         self.bowsprit_length /= my_scale;
